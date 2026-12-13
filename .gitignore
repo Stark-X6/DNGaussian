@@ -21,3 +21,5 @@ data/dtu/*
 data/llff/*
 data/nerf_synthetic/*
 !*.gitkeep
+
+/.idea/deployment.xml
